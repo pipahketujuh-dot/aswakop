@@ -3,7 +3,11 @@
 A new Flutter project.
 
 ## Getting Started
-clone repo
+Clone repository dan pasang dependensi Flutter:
+
+```bash
+git clone [https://github.com/pipahketujuh-dot/aswakop.git](https://github.com/pipahketujuh-dot/aswakop.git)
+cd aswakop
 flutter pub get
 This project is a starting point for a Flutter application.
 
